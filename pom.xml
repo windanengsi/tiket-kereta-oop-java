@@ -13,7 +13,7 @@
 
     <name>tiket-kereta</name>
 
-    <!-- 🔥 FIX JAVA VERSION -->
+    <!-- FIX JAVA VERSION -->
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>17</maven.compiler.release>
@@ -29,7 +29,7 @@
         </dependency>
     </dependencies>
 
-    <!-- 🔥 FIX COMPILER + RUN -->
+    <!-- FIX COMPILER + RUN -->
     <build>
         <plugins>
 

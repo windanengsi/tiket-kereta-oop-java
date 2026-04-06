@@ -11,6 +11,7 @@ public class App {
 
         Tiket t1 = new TiketEkonomi("Winda", "Bandung", 100000);
         Tiket t2 = new TiketBisnis("Fatmah", "Jakarta", 150000);
+        
 
         // Tiket 1 (tampilan tiket ekonomi)
         System.out.println("=== Tiket Ekonomi ===");
