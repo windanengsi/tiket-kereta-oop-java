@@ -16,6 +16,8 @@ public class App {
 
         Scanner input = new Scanner(System.in);
 
+        try {
+            
 
         // DATA KERETA (DINAMIS)
         List<Kereta> daftarKereta = new ArrayList<>();
@@ -73,6 +75,11 @@ public class App {
         Pembayaran bayar = new PembayaranOnline();
         bayar.prosesPembayaran(tiket.hitungHarga());
 
+    } catch (Exception e) {
+        System.out.println("Input tidak valid: " + e.getMessage());
+        } finally {
         input.close();
+
+        }
     }
 }
