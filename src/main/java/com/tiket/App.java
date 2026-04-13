@@ -43,6 +43,11 @@ public class App {
         System.out.print("Masukkan Nama: ");
         String nama = input.nextLine();
 
+        // Validasi Nama
+        if (nama.isEmpty()) {
+            throw new IllegalArgumentException("Nama tidak boleh kosong!");
+        }
+
         System.out.print("Pilih nomor kereta: ");
         int pilih = input.nextInt();
         input.nextLine(); // biar aman
@@ -76,7 +81,7 @@ public class App {
         bayar.prosesPembayaran(tiket.hitungHarga());
 
     } catch (Exception e) {
-        System.out.println("Input tidak valid: " + e.getMessage());
+        System.out.println("Input tidak valid, silahkan input ulang! " + e.getMessage());
         } finally {
         input.close();
 
